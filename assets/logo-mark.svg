@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" role="img" aria-labelledby="title desc">
+<title id="title">YAVKON 岩穹科技标志</title>
+<desc id="desc">以字母 Y 融合山峰轮廓与露天矿采坑台阶的简约标志</desc>
+<g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M12 88 56 37 82 65 116 19 168 88" stroke="#B51F2B" stroke-width="7"/>
+  <path d="M56 56 90 84 124 56 M90 84V108" stroke="#B51F2B" stroke-width="6"/>
+  <path d="M20 98H160 M67 98l14 8h28l14-8" stroke="#586675" stroke-width="3.5"/>
+</g>
+</svg>
