@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Y与K融合的扁平化几何标志">
-  <path d="M82 88 256 256v168" fill="none" stroke="#142B4B" stroke-width="54" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M256 256 430 88M256 256l174 168" fill="none" stroke="#1689E8" stroke-width="54" stroke-linecap="square" stroke-linejoin="miter"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" role="img" aria-label="YAVKON 扁平化蓝灰色 YK 环绕标志">
+<path fill="#AAB7C7" d="M250 170h205c36 0 69 14 95 39l119 117-83 86-128-128c-15-15-32-23-52-23H250z"/>
+<path fill="#AAB7C7" d="M746 352 944 170h188L893 395l300 257h-205z"/>
+<path fill="#0879E8" d="M574 462 780 170h182L574 531z"/>
+<path fill="#0879E8" d="M574 531 780 352l89 84-224 165 266-75c-124 79-274 128-453 156z"/>
+<path fill="none" stroke="#0879E8" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" d="M745 132C900 47 1117 3 1255 32c105 22 125 94 65 176-52 72-154 140-285 205"/>
+<path fill="none" stroke="#0879E8" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" d="M348 292C196 371 84 472 70 560 55 660 164 711 337 694c67-7 135-26 205-53"/>
+<path fill="none" stroke="#0879E8" stroke-width="16" stroke-linecap="round" d="M846 606c-78 38-161 66-248 83"/>
 </svg>
